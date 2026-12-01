@@ -1,17 +1,17 @@
 .marco {
     position: relative;
-    width: 140px;
-    height: 130px;
+    width: 240px;
+    height: 230px;
     border: 1px solid black;
 }
 
-.marco img {
+img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.marco h2 {
+h2 {
     position: absolute;
     margin: 0;
     padding: 5px;
@@ -28,12 +28,16 @@
 
 .bottom {
     bottom: 5px;
-    right: 5px;
+    left: 5px;
+    width: 95%;
+    box-sizing: border-box;
+    text-align: right;
 }
 
 .left {
     left: 5px;
     top: 5px;
+    bottom: 5px;
     writing-mode: vertical-rl;
     text-orientation: upright;
 }
@@ -41,6 +45,7 @@
 .right {
     top: 5px;
     right: 5px;
+    bottom: 5px;
     text-orientation: mixed;
     writing-mode: vertical-rl;
 }
