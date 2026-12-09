@@ -1,0 +1,36 @@
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.menu {
+    width: 160px;
+}
+
+li {
+    position: relative;
+}
+
+a {
+    display: block;
+    padding: 8px;
+    border: 1px solid black;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: grey;
+    color: white;
+}
+
+li ul {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 160px;
+}
+
+li:hover>ul {
+    display: block;
+}
