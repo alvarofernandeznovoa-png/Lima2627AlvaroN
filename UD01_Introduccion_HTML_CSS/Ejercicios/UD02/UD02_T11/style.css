@@ -1,0 +1,47 @@
+nav {
+    background-color: grey;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+}
+
+li {
+    border: 1px solid black;
+    background-color: rgb(59, 59, 219);
+}
+
+a {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+
+.ej1>ul {
+    padding: 0;
+}
+
+.ej2>ul {
+    padding: 0;
+    justify-content: flex-end;
+}
+
+.ej3 ul li {
+    flex: 1;
+}
+
+.ej3>ul {
+    padding: 0;
+    justify-content: center;
+}
+
+.ej4>ul {
+    padding: 0;
+    justify-content: space-between;
+}
+
+.ej5>ul {
+    padding: 0;
+    justify-content: space-around;
+}
