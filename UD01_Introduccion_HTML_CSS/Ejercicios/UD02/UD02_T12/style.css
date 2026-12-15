@@ -1,3 +1,41 @@
-nav{
-    /*je*/
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+figure {
+    position: relative;
+    min-height: 180px;
+    min-width: 180px;
+    flex: 1;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    margin: 0;
+    box-shadow: 0.25rem 0.25rem 0.25rem #333;
+    flex: 1;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+figure:hover figcaption{
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+figcaption {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-size: 15px;
+    bottom: 0;
+    width: 100%;
+    font-family: sans-serif;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 0.25rem 0.50rem;
 }

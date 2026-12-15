@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    background-color: #202C36;
+    text-align: center;
+}
+
+hgroup {
+    padding-bottom: 0.5rem;
+}
+
+header * {
+    color: white;
+    margin: 0;
+}
+
+header>p {
+    font-size: 0.80rem;
+    text-transform: uppercase;
+    padding-top: 0.25rem;
+}
+
+header hgroup h2 {
+    font-size: 0.80rem;
+    font-style: italic;
+    padding-top: 0.25rem;
+}
+
+header nav {
+    background-color: #A52C2C;
+}
+
+header nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    justify-content: center;
+}
+
+header nav ul a {
+    display: block;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.80rem;
+    font-family: sans-serif;
+    padding: 0.25rem 0.75rem;
+}
+
+header nav ul a:hover {
+    background-color: #5e1919;
+}
+
+main,
+footer {
+    max-width: 960px;
+    width: 80%;
+    min-width: 600px;
+    margin: 0 auto;
+    text-align: justify;
+}
+
+footer {
+    text-align: center;
+}
+
+section>h2 {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #A52C2C;
+    margin: 0;
+}
+
+article h1 {
+    margin: 0;
+}
+
+figure {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+figure img {
+    object-fit: cover;
+    overflow: hidden;
+    height: 240px;
+    width: 100%;
+}
+
+figcaption {
+    color: #333;
+    font-size: 0.65rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+section {
+    border-bottom: 2px solid #333;
+    margin-top: 1.5rem;
+}
+
+.flota-izq {
+    float: left;
+    margin-right: 0.5rem;
+}
+
+.flota-der {
+    float: right;
+    margin-left: 0.5rem;
+}
+
+.img-peque img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.img-peque {
+    width: 280px;
+    height: 200px;
+}
+
+table {
+    border-collapse: collapse;
+    font-family: sans-serif;
+    width: 100%;
+}
+
+thead {
+    background-color: lightgray;
+    border-bottom: 2px solid rgb(157 157 157);
+}
+
+table caption {
+    font-weight: bold;
+    font-size: 0.90rem;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 0.5rem;
+}
